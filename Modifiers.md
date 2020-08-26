@@ -10,7 +10,8 @@ They use PK's attribute system so any ability using that system is supported (su
 Do note that the modification takes place during the AbilityStartEvent so some values might not be affected (it depends on the ability implementation).
 
 ### Example: _modifiers.yml_
-```AvatarState:
+```
+AvatarState:
   Combustion:
     ChargeTime: 0
   Bolt:
