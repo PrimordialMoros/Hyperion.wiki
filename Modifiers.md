@@ -29,7 +29,7 @@ AvatarState:
 The format is: AvatarState.AbilityName.AttributeName: Value
 
 [Basic Attributes](https://github.com/ProjectKorra/ProjectKorra/blob/master/src/com/projectkorra/projectkorra/attribute/Attribute.java). There are also other attributes with custom names.
-### Note 1: The some abilities might use a different internal ability name.
+### Note 1: Some abilities might use a different internal name.
 ### Note 2: The value must correspond to the type of attribute.
 It's recommended you thoroughly test the abilities while in AvatarState after setting the modifiers as any incorrect modifiers will throw warnings in your server's console.
 To find how they are used I suggest checking the source code but _most_ of them have descriptive names.
